@@ -8,3 +8,4 @@ config.status
 depcomp
 missing
 install-sh
+configure~
