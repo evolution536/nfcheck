@@ -7,8 +7,10 @@ created the brief tool `nfcheck` to implement unique IP address counting directl
 
 ## Installing
 
+We need a few libraries to support Boost C++ components and decompression on nfdump files. Furthermore, we need autoconf and automake to install nfcheck.
+
 ```
-apt-get install liblzo2-dev liblz4-dev libboost-dev
+apt-get automake autoconf g++ install liblzo2-dev liblz4-dev libboost-dev
 ```
 
 Then, execute the following commands to build and install nfdumpeditor.
